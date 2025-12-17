@@ -1,0 +1,233 @@
+:root {
+    --bg-sand: #fdfcf8;
+    --text-dark: #2c3e50;
+    --accent-green: #27ae60;
+    --accent-blue: #2980b9;
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-sand);
+    color: var(--text-dark);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+/* Header */
+.travel-header {
+    padding: 1.5rem 0;
+    border-bottom: 2px solid #eee;
+    background: white;
+}
+
+.header-inner {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.25rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.brand .dot {
+    color: var(--accent-green);
+}
+
+.travel-header nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 600;
+    margin-left: 1.5rem;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+/* Hero */
+.hero-header {
+    text-align: center;
+    padding: 4rem 1.5rem 0;
+    background: linear-gradient(to bottom, #fff, var(--bg-sand));
+}
+
+.hero-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.tagline {
+    display: block;
+    font-family: var(--font-heading);
+    color: var(--accent-blue);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    line-height: 1;
+    margin-bottom: 1.5rem;
+    color: #1a252f;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.hero-device {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    /* Basic float animation */
+    animation: float 4s ease-in-out infinite;
+    width: 300px;
+    /* Limit width for mini feel */
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Content */
+.journal-entry {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+.journal-entry h2 {
+    font-family: var(--font-heading);
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+.specs-list {
+    list-style: none;
+    margin-top: 2rem;
+    border-top: 1px dashed #ccc;
+    padding-top: 2rem;
+}
+
+.specs-list li {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+/* Ticket Offer Card */
+.offer-card-section {
+    padding: 2rem 1.5rem 6rem;
+    background-image: repeating-linear-gradient(45deg, #f0f0f0 25%, transparent 25%, transparent 75%, #f0f0f0 75%, #f0f0f0), repeating-linear-gradient(45deg, #f0f0f0 25%, #fdfcf8 25%, #fdfcf8 75%, #f0f0f0 75%, #f0f0f0);
+    background-position: 0 0, 10px 10px;
+    background-size: 20px 20px;
+}
+
+.ticket-card {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.ticket-header {
+    background: var(--accent-blue);
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.ticket-body {
+    padding: 3rem 2rem;
+    text-align: center;
+    border: 2px dashed #ddd;
+    /* Perforated look */
+    border-top: none;
+    margin: 0 10px 10px;
+    border-radius: 0 0 8px 8px;
+}
+
+.ticket-body h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.cta-area {
+    margin-top: 2rem;
+}
+
+.scarcity-alert {
+    font-size: 0.85rem;
+    color: #e74c3c;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.action-btn {
+    display: block;
+    background: var(--accent-green);
+    color: white;
+    text-decoration: none;
+    padding: 1.2rem;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 1rem;
+    transition: transform 0.2s;
+    box-shadow: 0 4px 6px rgba(39, 174, 96, 0.2);
+}
+
+.action-btn:hover {
+    transform: translateY(-2px);
+    background: #219150;
+}
+
+.fine-print {
+    margin-top: 1rem;
+    font-size: 0.75rem;
+    color: #999;
+}
+
+.footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.8rem;
+    color: #95a5a6;
+    background: white;
+}
